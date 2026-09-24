@@ -1,0 +1,34 @@
+{
+  "version": "1.0.1",
+  "build": "6",
+  "bundle_id": "com.dieod.futaneko",
+  "macho_count": 17,
+  "mpv_in_ipa_sha256": "2ad50d821a445cd1922a3913cf04f6c632aa5328bcccdf9d5c4ca7244031e47a",
+  "mpv_linked_sections_sha256": "1ea6be497c25862c2bec2c964a6620810f98e2f77c754d40e7fcaaa129a36810",
+  "mpv_original_sha256": "0dfe6fedd0117dc72337a62ee94bb68611980cd0014c894b7206a1d1992c2542",
+  "original_profile_removed": true,
+  "app_source_included": false,
+  "encrypted_macho_count": 0,
+  "source_matching_method": "original-build-sections-and-source-hashes",
+  "reference_sections_match": true,
+  "byte_identical_rebuild_claimed": false,
+  "original_ipa_sha256": "769e29bbe29360678b177817e5985fea1374a407abe3821a2d599112cf9602fb",
+  "schema_version": 1,
+  "materials_kind": "public-library-compliance-materials",
+  "materials_repository": "https://github.com/dieOD/futaneko-video-compliance",
+  "build_info_origin": "original-native-build",
+  "archives": [
+    {
+      "file": "FutaNeko-1.0.1-6-video-sources.tar.gz",
+      "sha256": "f931691f4ae266691b8bbad6df1ac739fbc9d5f1ecc9a44144a3b6c60f952fca",
+      "bytes": 24881455,
+      "checked_files": 92
+    },
+    {
+      "file": "FutaNeko-1.0.1-6-relink.tar.gz",
+      "sha256": "2b51fae703f609e0ecee2803b0de0f8e984c825ae003af7dc564bda740b18eb7",
+      "bytes": 14541251,
+      "checked_files": 142
+    }
+  ]
+}

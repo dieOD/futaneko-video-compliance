@@ -17,6 +17,7 @@ FutaNekoはLGPL 2.1以降の [FFmpeg](https://ffmpeg.org/)、mpv、libplaceboと
 | 1.0.0 (3) | 初回ストア提出版の記録。MP4／MOV判定修正とアプリ内の利用条件・資料案内を含む | [ビルド3の資料一式](https://github.com/dieOD/futaneko-video-compliance/releases/tag/ios-1.0.0-3) |
 | 1.0.0 (4) | 再審査用ビルド。サムネイル初期OFF・初期NG・NG巻き込み修正を含む | [ビルド4の資料一式](https://github.com/dieOD/futaneko-video-compliance/releases/tag/ios-1.0.0-4) |
 | 1.0.1 (5) | 更新申請予定版。ID修正・削除反映・画像NG待ち改善・カタログ画像引継ぎ・ギャラリーNG修正を含む。動画ネイティブ部品はビルド4と同じ構成 | [ビルド5の資料一式](https://github.com/dieOD/futaneko-video-compliance/releases/tag/ios-1.0.1-5) |
+| 1.0.1 (6) | 更新審査用ビルド。音声付きWebMのMP4変換停止を修正した動画部品と、公開後の要望対応を含む | [ビルド6の資料一式](https://github.com/dieOD/futaneko-video-compliance/releases/tag/ios-1.0.1-6) |
 
 Build 2の資料は、固定済みIPAから作成した当時のスナップショットです。現在のアプリソースに加わった後続の変更（動画MIME検証の修正を含む）は含みません。App Store提出済み・承認済み・最新版であることを示す資料ではありません。
 
@@ -25,6 +26,8 @@ Build 3は別のIPAに対応する新しい資料です。動画ネイティブ�
 Build 4は再審査用の別IPAに対応する資料です。動画ネイティブ部品はBuild 3と同じ構成で、本体側にサムネイル初期OFF・初期NG・NG巻き込み修正を含みます。利用者は設定からサムネイル表示をON/OFFできます。Futafuta連携・内部検証機能は無効を維持し、Build 1・2・3の固定資料は上書きしていません。
 
 Build 5は1.0.1 (5)の更新申請予定版です。現行ソースの動画ネイティブ部品はBuild 4と同じ構成で、上記のアプリ側修正を含みます。Build 4のnative-referenceと対応ソースにあるネイティブ原本はハッシュ照合後に再利用できますが、Build 4のRunner.app、MANIFEST、release-manifest、IPAハッシュは流用せず、新しいIPAから別のキットを作成します。Build 1・2・3・4の固定資料は上書きしていません。公開後の審査・公開状態は、実際のリリース欄とmanifestを確認してください。
+
+Build 6は音声付きWebMのMP4変換停止を修正した新しい動画ネイティブ部品を含みます。映像と音声の供給・終了通知を独立させ、ローカル専用と入出力の制限は維持しています。今回再構築したFrameworkと新IPAの実装sectionを照合し、新しい対応ソースと再リンク材料を生成しました。公開アプリのFutafuta連携は検索結果の取得と外部ブラウザでの過去ログ閲覧に限定され、内部検証版の過去ログ本文取得は無効です。旧1〜5の固定資料は保持しています。
 
 資料の公開は、そのアプリがApp Storeで一般公開済みであることや、Appleの審査承認を意味しません。
 
