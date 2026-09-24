@@ -1,0 +1,21 @@
+{
+  "version": "1.0.1",
+  "build": "5",
+  "bundle_id": "com.dieod.futaneko",
+  "macho_count": 17,
+  "mpv_in_ipa_sha256": "330c57a1d6bd83ba5a46be44073e4f08334781fc493722aeb874df0655948073",
+  "mpv_linked_sections_sha256": "4dc117031317aec672746630bda74d600b53b40674bd3e52636345da5af06433",
+  "mpv_original_sha256": "db9346248d81251433c04b909986fd8e9d04f549f32c3a6faff7c8dcf311ff1a",
+  "original_profile_removed": true,
+  "app_source_included": false,
+  "encrypted_macho_count": 0,
+  "source_matching_method": "original-build-sections-and-source-hashes",
+  "reference_sections_match": true,
+  "byte_identical_rebuild_claimed": false,
+  "original_ipa_sha256": "3c9ccac810bfd7e39ac97fffa77a0db64c74c024408fc66d97cd0c15bed06cb5",
+  "schema_version": 1,
+  "materials_kind": "public-library-compliance-materials",
+  "materials_repository": "https://github.com/dieOD/futaneko-video-compliance",
+  "build_info_origin": "original-native-build",
+  "kit": "video-sources"
+}
